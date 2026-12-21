@@ -1,4 +1,5 @@
 public class Main {
+
     public static void main(String[] args) {
 
         Book book = new Book("Odyssey", "Homer", "Poem", 582, "Norton", "Test");
@@ -20,11 +21,12 @@ public class Main {
             "\n"
         );
 
+
         for (int i = 0; i < book.getChapterSize(); i++) {
-            if (book.getChapter(i) != null) {
-                System.out.println(book.getChapterSummary(book.getChapter(i)));
+            Chapter currentChapter = book.getChapter(i);
+            if (currentChapter != null) {
+                System.out.println(currentChapter + "\n");
             }
-            System.out.println();
         }
     }
 }

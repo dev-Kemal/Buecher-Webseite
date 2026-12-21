@@ -44,10 +44,6 @@ public class Book {
         return chapter.size();
     }
 
-    public String getChapterSummary(Chapter chapter) {
-        return chapter.getChapterString();
-    }
-
     public String getName() {
         return name;
     }

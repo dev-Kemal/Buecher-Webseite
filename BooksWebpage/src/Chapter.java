@@ -34,12 +34,13 @@ public class Chapter {
         this.summary = summary;
     }
 
-    public String getChapterString() {
-        StringBuilder sb = new StringBuilder("");
+    @Override
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
 
-        sb.append("Name: " + getName())
-        .append("\nPages: " + getPages())
-        .append("\nSummary: " + getSummary());
+        sb.append("Name: ").append(getName())
+        .append("\nPages: ").append(getPages())
+        .append("\nSummary: ").append(getSummary());
 
         return sb.toString();
     }
